@@ -1,4 +1,5 @@
 import {
+  Badge,
   Divider,
   Stack,
   Text,
@@ -13,6 +14,8 @@ import {
   List,
   ListItem,
   ListIcon,
+  Wrap,
+  WrapItem,
 } from "@chakra-ui/react";
 import { ChevronRightIcon } from "@chakra-ui/icons";
 import { Fade } from "react-reveal";
@@ -50,38 +53,58 @@ export default function Experience({ color }) {
             {experience
               .filter((exp) => exp.tags.includes(selected))
               .map((exp) => (
-                <Fade bottom>
-                  <Card key={exp.company} size="sm">
+                <Fade key={exp.company} bottom>
+                  <Card size="sm">
                     <CardHeader>
-                      <Flex justifyContent="space-between">
+                      <Flex
+                        justifyContent="space-between"
+                        direction={{ base: "column", sm: "row" }}
+                        gap={2}
+                        textAlign="left"
+                      >
                         <HStack>
-                          <Image src={exp.image} h={50} />
-                          <Box px={2} align="left">
+                          {exp.image && <Image src={exp.image} alt="" h={50} />}
+                          <Box>
                             <Text fontWeight={600}>{exp.company}</Text>
                             <Text>{exp.position}</Text>
                           </Box>
                         </HStack>
-                        <Text px={2} fontWeight={300}>
+                        <Text fontWeight={300}>
                           {exp.duration}
                         </Text>
                       </Flex>
                     </CardHeader>
-                    <CardBody>
-                      <Flex>
-                        <List align="left" spacing={3}>
-                          {exp.listItems.map((item, index) => (
-                            <ListItem key={index}>
-                              <ListIcon
-                                boxSize={6}
-                                as={ChevronRightIcon}
-                                color={`${color}.500`}
-                              />
-                              {item}
-                            </ListItem>
-                          ))}
-                        </List>
-                      </Flex>
-                    </CardBody>
+                    {(exp.badges.length > 0 || exp.listItems.length > 0) && (
+                      <CardBody>
+                        <Stack spacing={3} textAlign="left">
+                          {exp.listItems.length > 0 && (
+                            <List spacing={3}>
+                              {exp.listItems.map((item) => (
+                                <ListItem key={item}>
+                                  <ListIcon
+                                    boxSize={6}
+                                    as={ChevronRightIcon}
+                                    color={`${color}.500`}
+                                  />
+                                  {item}
+                                </ListItem>
+                              ))}
+                            </List>
+                          )}
+                          {exp.badges.length > 0 && (
+                            <Wrap spacing={2}>
+                              {exp.badges.map(({ name, colorScheme }) => (
+                                <WrapItem key={name}>
+                                  <Badge colorScheme={colorScheme} whiteSpace="normal" textTransform="none">
+                                    {name}
+                                  </Badge>
+                                </WrapItem>
+                              ))}
+                            </Wrap>
+                          )}
+                        </Stack>
+                      </CardBody>
+                    )}
                   </Card>
                 </Fade>
               ))}

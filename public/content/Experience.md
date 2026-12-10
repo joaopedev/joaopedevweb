@@ -1,124 +1,187 @@
 ## Guberman
 - *Trainee Fullstack* | Março 2022 - Maio 2022
-- ![logo512](../assets/guberman_logo.jpg)
+- ![](/assets/guberman_logo.jpg)
 - Tags: Companies
 - Badges:
-  - Front [blue]
+  - ASP.NET [purple]
+  - Vue.js [cyan]
+  - C# [blue]
+  - .NET [purple]
+  - FoxPro [green]
+  - MySQL [green]
 - List Items:
-  - Frontend: .ASPNET, VUE JS;
-  - Backend: C#. .NET, FoxPro;
-  - Database: MYSQL;
+
+## Loga
+- *Technical Support* | Março 2022 - Maio 2022
+- ![]()
+- Tags: Companies
+- Badges:
+- List Items:
 
 ## EcoSoft
-- *Trainee Fullstack* | Julho 2022 - Dezembro 2022
-- ![logo512](../assets/ecosoft_solucoes_ambientais_logo.jpg)
+- *Development Trainee* | Julho 2022 - Fevereiro 2023
+- ![](/assets/ecosoft_solucoes_ambientais_logo.jpg)
 - Tags: Companies
 - Badges:
-  - Badge [blue]
+  - AngularJS [cyan]
+  - Node.js [purple]
+  - PostgreSQL [green]
+  - Telegram Bot API [purple]
 - List Items:
-  - Frontend: AngularTS;
-  - Backend: NodeTS;
-  - Database: PostgreSQL;
+  - Built an automated health-check system that monitored more than 50 environmental monitoring devices across 50 cities.
 
 ## Smart Innovation
-- *Developer FullStack* | Março 2023 - Julho 2023
-- ![logo512](../assets/smartinnovationbr_logo.jpg)
+- *Full Stack Developer* | Março 2023 - Dezembro 2023
+- ![](/assets/smartinnovationbr_logo.jpg)
 - Tags: Companies
 - Badges:
-  - Badge [blue]
+  - C# [blue]
+  - .NET Framework [purple]
+  - AngularJS [cyan]
+  - Entity Framework [green]
+  - SOAP APIs [purple]
+  - React.js [cyan]
+  - Next.js [cyan]
+  - Node.js [purple]
+  - NestJS [purple]
+  - TypeScript [blue]
+  - PostgreSQL [green]
+  - Docker [orange]
 - List Items:
-  - Frontend: AngularJS, ReactTS, .NET, NextJS;
-  - Backend: C#, NodeTS, NestJS;
-  - Database: PostgreSQL;
-  - Docker;
-
-## JS Soluction
-- *Developer Backend* | Dezembro 2023 - Fevereiro 2024
-- ![logo512](../assets/js_soluctions_logo.jpg)
-- Tags: Companies
-- Badges:
-  - Badge [blue]
-- List Items:
-  - Frontend: ReactJS, ChakraUI;
-  - Backend: NodeJS(Typescript), Python;
-  - Database: PostgreSQL;
-  - Docker;
+  - Maintained a legacy enterprise platform during modernization and improved service reliability with load testing and API rate limiting.
 
 ## EMPFO App
-- *Developer Backend* | Agosto 2023 - Dezembro 2024
-- ![logo512](../assets/empfo.jpg)
+- *Backend Developer* | Agosto 2023 - Dezembro 2024
+- ![](/assets/empfo.jpg)
 - Tags: Companies
 - Badges:
-  - Badge [blue]
+  - React Native [cyan]
+  - Expo [cyan]
+  - Node.js [purple]
+  - TypeScript [blue]
+  - PostgreSQL [green]
+  - Docker [orange]
 - List Items:
-  - Frontend: React Native(Expo GO);
-  - Backend: NodeJS(Typescript);
-  - Database: PostgreSQL;    
-  - Docker;
+
+## JS Soluction
+- *Backend Developer* | Dezembro 2023 - Fevereiro 2024
+- ![](/assets/js_soluctions_logo.jpg)
+- Tags: Companies
+- Badges:
+  - React.js [cyan]
+  - Chakra UI [cyan]
+  - Node.js [purple]
+  - TypeScript [blue]
+  - Python [blue]
+  - PostgreSQL [green]
+  - Docker [orange]
+- List Items:
+
+## Workana
+- *Full Stack Developer* | Dezembro 2023 - Outubro 2025
+- ![]()
+- Tags: Companies
+- Badges:
+  - Vimeo API [purple]
+  - Generative AI [pink]
+  - Production Deployment [teal]
+- List Items:
+  - Delivered four client projects in education, women’s safety, event gamification, and generative AI.
+
+## Timenow
+- *Full Stack Developer* | Abril 2024 - Maio 2025
+- ![](/assets/timenow_logo.png)
+- Tags: Companies
+- Badges:
+  - Python [blue]
+  - FastAPI [purple]
+  - React.js [cyan]
+  - OpenAI API [pink]
+  - Pinecone [pink]
+  - Retrieval-Augmented Generation (RAG) [pink]
+  - Chakra UI [cyan]
+  - AngularJS [cyan]
+  - Node.js [purple]
+  - TypeScript [blue]
+  - C# [blue]
+  - PostgreSQL [green]
+  - SQL [blue]
+  - Docker [orange]
+- List Items:
+  - Helped build an enterprise generative AI platform and integrate more than 20,000 internal documents into a searchable knowledge base.
 
 ## Prefeitura Municipal Campos Dos Goytacazes
-- *Developer Fullsack* | Julho 2024- Janeiro 2025
-- ![logo512](../assets/android-chrome-512x512.png)
+- *Full Stack Developer* | Julho 2024 - Janeiro 2025
+- ![](/assets/android-chrome-512x512.png)
 - Tags: Companies
 - Badges:
-  - Badge [blue]
+  - React.js [cyan]
+  - Node.js [purple]
+  - TypeScript [blue]
+  - PostgreSQL [green]
+  - Docker [orange]
 - List Items:
-  - Frontend: ReactJS;
-  - Backend: NodeJS(Typescript);
-  - Database: PostgreSQL;    
-  - Docker;  
-  
-## TimeNow 
-- *Developer Fullstack* | Abril 2024 - Fevereiro 2025
-- ![logo512](../assets/timenow_logo.png)
-- Tags: Companies
-- Badges:
-  - Badge [blue]
-- List Items:
-  - Frontend: ReactJS, ChakraUI, AngularJS;
-  - Backend: NodeJS(Typescript), Docker, Python, C#;
-  - Database: PostgreSQL, SQL; 
-  - Docker;
 
 ## Converge que cola
-- *Developer Backend* | Abril 2025 - Julho 2025
-- ![logo512](../assets/converge-que-cola.png)
+- *Backend Developer* | Abril 2025 - Julho 2025
+- ![](/assets/converge-que-cola.png)
 - Tags: Companies
 - Badges:
-  - Badge [blue]
+  - NestJS [purple]
+  - TypeORM [green]
+  - Heroku [orange]
+  - PostgreSQL [green]
 - List Items:
-  - Backend: Nestjs, TypeORM, Heroku;
-  - Database: PostgreSQL
 
 ## Nexta Delivery
-- *Developer Backend* | Setembro 2025 - Novembro 2025
-- ![logo512](../assets/nexta_delivery_logo.jpg)
+- *Mid-Level Backend Developer* | Abril 2025 - Novembro 2025
+- ![](/assets/nexta_delivery_logo.jpg)
 - Tags: Companies
 - Badges:
-  - Badge [blue]
+  - Node.js [purple]
+  - JavaScript [blue]
+  - AWS Lambda [orange]
+  - Amazon SQS [orange]
+  - DynamoDB [green]
+  - Amazon S3 [orange]
+  - CloudWatch [orange]
+  - API Gateway [orange]
+  - iFood API [purple]
+  - Mapbox [purple]
 - List Items:
-  - Backend: AWS, Lambda, Javascrip, S3 Bucket, SQS, API Gateway, CloudWatch with cron-jobs;
-  - Database: DynamoDB
+  - Migrated 80% of order-processing workloads to an event-driven AWS serverless architecture that supported approximately 20,000 orders per hour.
 
-## Leaf Consultoria
-- *Developer Fullstack* | Novembro 2025 - Abril 2026
-- ![logo512](../assets/leaf.png)
+## Leaf Consulting
+- *Mid-Level Full Stack Developer* | Outubro 2025 - Fevereiro 2026
+- ![](/assets/leaf.png)
 - Tags: Companies
 - Badges:
-  - Badge [blue]
+  - C# [blue]
+  - .NET [purple]
+  - ASP.NET Core [purple]
+  - Angular [cyan]
+  - TypeScript [blue]
+  - Entity Framework [green]
+  - PostgreSQL [green]
+  - Web Scraping [teal]
 - List Items:
-  - Front-end: C#, .NET 8.0 +;
-  - Backend: C#, Entity Framework;  
-  - Database: Postgres;  
+  - Built an end-to-end platform targeting approximately 6,000 real estate agents in Miami and automated daily data collection.
 
-## Nina Saude
-- *Developer Fullstack* | Abril 2026 - Atual
-- ![logo512](../assets/ninasaude_logo.jpg)
+## Nina Saúde
+- *Mid-Level Full Stack Developer* | Abril 2026 - Atual
+- ![](/assets/ninasaude_logo.jpg)
 - Tags: Companies
 - Badges:
-  - Badge [blue]
+  - TypeScript [blue]
+  - Node.js [purple]
+  - AdonisJS [purple]
+  - NestJS [purple]
+  - Angular [cyan]
+  - React Native [cyan]
+  - Expo [cyan]
+  - PostgreSQL [green]
+  - MySQL [green]
+  - Amazon Web Services (AWS) [orange]
+  - Mapbox [purple]
 - List Items:
-  - Front-end: NestJS, AngularJS ;
-  - Backend: AdonisJS, NestjS, AWS; 
-  - Mobile: React Native, Expo
-  - Database: Postgres, MySQL;  
+  - Implemented direct sales in a React Native nursing application and led a mapping migration to Mapbox.

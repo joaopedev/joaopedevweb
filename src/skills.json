@@ -1,0 +1,97 @@
+[
+  {
+    "title": "Languages",
+    "color": "blue",
+    "skills": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "C#",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Backend",
+    "color": "purple",
+    "skills": [
+      "Node.js",
+      "NestJS",
+      "AdonisJS",
+      "FastAPI",
+      "ASP.NET Core",
+      ".NET",
+      "REST APIs",
+      "SOAP APIs",
+      "Microservices",
+      "API Integration"
+    ]
+  },
+  {
+    "title": "Frontend & Mobile",
+    "color": "cyan",
+    "skills": [
+      "React.js",
+      "Next.js",
+      "Angular",
+      "AngularJS",
+      "React Native",
+      "Expo",
+      "Chakra UI"
+    ]
+  },
+  {
+    "title": "Cloud & Infrastructure",
+    "color": "orange",
+    "skills": [
+      "Amazon Web Services (AWS)",
+      "AWS Lambda",
+      "Amazon SQS",
+      "Amazon S3",
+      "API Gateway",
+      "CloudWatch",
+      "Docker",
+      "Heroku"
+    ]
+  },
+  {
+    "title": "Databases & ORM",
+    "color": "green",
+    "skills": [
+      "PostgreSQL",
+      "MySQL",
+      "SQL Server",
+      "DynamoDB",
+      "TypeORM",
+      "Entity Framework"
+    ]
+  },
+  {
+    "title": "Architecture & Engineering",
+    "color": "teal",
+    "skills": [
+      "Serverless Architecture",
+      "Event-Driven Architecture",
+      "Distributed Systems",
+      "Asynchronous Processing",
+      "Database Design",
+      "Automated Testing",
+      "Load Testing",
+      "Performance Optimization",
+      "Production Deployment",
+      "Process Automation"
+    ]
+  },
+  {
+    "title": "Artificial Intelligence",
+    "color": "pink",
+    "skills": [
+      "Generative AI",
+      "Large Language Models (LLMs)",
+      "Retrieval-Augmented Generation (RAG)",
+      "OpenAI API",
+      "Pinecone",
+      "Vector Databases",
+      "Prompt Engineering"
+    ]
+  }
+]
