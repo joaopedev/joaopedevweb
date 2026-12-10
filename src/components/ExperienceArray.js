@@ -1,51 +1,25 @@
 import { useState, useEffect } from "react";
 
 const parseExperience = (mdContent) => {
-  const experience = [];
-  const lines = mdContent.split("\n");
+  const visibleContent = mdContent.replace(/<!--[\s\S]*?-->/g, "");
 
-  for (let i = 0; i < lines.length; i++) {
-    const line = lines[i];
+  return visibleContent.split(/^## /m).slice(1).map((section) => {
+    const [company, roleLine, imageLine, tagsLine, ...lines] = section.split(/\r?\n/);
+    const [role, duration] = roleLine.slice(2).split("|").map((value) => value.trim());
+    const listMarker = lines.findIndex((line) => line.trim() === "- List Items:");
+    const listItems = listMarker < 0 ? [] : lines.slice(listMarker + 1)
+      .filter((line) => line.startsWith("  - "))
+      .map((line) => line.slice(4).trim());
 
-    if (line.startsWith("## ")) {
-      const company = line.substr(3).trim();
-      const positionLine = lines[++i]
-        .substr(2)
-        .split("|")
-        .map((s) => s.trim());
-      const position = positionLine[0].slice(1, -1);
-      const duration = positionLine[1].trim();
-      const imageLine = lines[++i];
-      const image = imageLine.match(/!\[(.*)\]\((.*)\)/)[2];
-      const tags = lines[++i].split(":")[1].trim();
-      const badges = [];
-      const listItems = [];
-
-      while (lines[++i] && !lines[i].startsWith("- Badges:")) {}
-      while (lines[++i] && lines[i].startsWith("  - ")) {
-        const badgeLine = lines[i].substr(4).split("[");
-        const badgeName = badgeLine[0].trim();
-        const badgeColor = badgeLine[1].split("]")[0].trim();
-        badges.push({ name: badgeName, colorScheme: badgeColor });
-      }
-
-      while (lines[++i] && lines[i].startsWith("  - ")) {
-        listItems.push(lines[i].substr(4));
-      }
-
-      experience.push({
-        image,
-        company,
-        position,
-        duration,
-        badges,
-        listItems,
-        tags,
-      });
-    }
-  }
-
-  return experience;
+    return {
+      company: company.trim(),
+      position: role.slice(1, -1),
+      duration,
+      image: imageLine.match(/!\[[^\]]*\]\(([^)]*)\)/)?.[1] ?? "",
+      tags: tagsLine.slice("- Tags:".length).trim(),
+      listItems,
+    };
+  });
 };
 
 const ExperienceArray = () => {

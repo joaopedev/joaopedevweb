@@ -1,5 +1,4 @@
 import {
-  Badge,
   Divider,
   Stack,
   Text,
@@ -14,8 +13,6 @@ import {
   List,
   ListItem,
   ListIcon,
-  Wrap,
-  WrapItem,
 } from "@chakra-ui/react";
 import { ChevronRightIcon } from "@chakra-ui/icons";
 import { Fade } from "react-reveal";
@@ -74,35 +71,20 @@ export default function Experience({ color }) {
                         </Text>
                       </Flex>
                     </CardHeader>
-                    {(exp.badges.length > 0 || exp.listItems.length > 0) && (
+                    {exp.listItems.length > 0 && (
                       <CardBody>
-                        <Stack spacing={3} textAlign="left">
-                          {exp.listItems.length > 0 && (
-                            <List spacing={3}>
-                              {exp.listItems.map((item) => (
-                                <ListItem key={item}>
-                                  <ListIcon
-                                    boxSize={6}
-                                    as={ChevronRightIcon}
-                                    color={`${color}.500`}
-                                  />
-                                  {item}
-                                </ListItem>
-                              ))}
-                            </List>
-                          )}
-                          {exp.badges.length > 0 && (
-                            <Wrap spacing={2}>
-                              {exp.badges.map(({ name, colorScheme }) => (
-                                <WrapItem key={name}>
-                                  <Badge colorScheme={colorScheme} whiteSpace="normal" textTransform="none">
-                                    {name}
-                                  </Badge>
-                                </WrapItem>
-                              ))}
-                            </Wrap>
-                          )}
-                        </Stack>
+                        <List spacing={3} textAlign="left">
+                          {exp.listItems.map((item) => (
+                            <ListItem key={item}>
+                              <ListIcon
+                                boxSize={6}
+                                as={ChevronRightIcon}
+                                color={`${color}.500`}
+                              />
+                              {item}
+                            </ListItem>
+                          ))}
+                        </List>
                       </CardBody>
                     )}
                   </Card>
